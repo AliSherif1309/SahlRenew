@@ -1,0 +1,31 @@
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE & Local config
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Signing & Secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pem
+adi-registration.properties
+app/src/main/assets/adi-registration.properties
+
+# Logs
+*.log
+hs_err_pid*

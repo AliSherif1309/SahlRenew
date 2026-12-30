@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">سهل رينيو</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_add">إضافة عنصر</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_duplicate">نسخ</string>
+    <string name="action_archive">أرشفة</string>
+    <string name="action_unarchive">استعادة</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_mark_renewed">تحديد كمجدّد</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_copy_suffix">(نسخة)</string>
+    <string name="action_pick_photo">صورة</string>
+    <string name="action_pick_file">ملف</string>
+    <string name="action_open_attachment">فتح المرفق</string>
+    <string name="action_remove_attachment">إزالة</string>
+    <string name="action_allow_notifications">سماح</string>
+
+    <!-- Item Types -->
+    <string name="type_subscription">اشتراك</string>
+    <string name="type_warranty">ضمان</string>
+    <string name="type_document">مستند</string>
+    <string name="type_subscriptions">الاشتراكات</string>
+    <string name="type_warranties">الضمانات</string>
+    <string name="type_documents">المستندات</string>
+
+    <!-- Statuses -->
+    <string name="status_active">نشط</string>
+    <string name="status_paused">متوقف مؤقتًا</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="status_archived">مؤرشف</string>
+
+    <!-- Billing Cycles -->
+    <string name="cycle_weekly">أسبوعي</string>
+    <string name="cycle_monthly">شهري</string>
+    <string name="cycle_quarterly">ربع سنوي</string>
+    <string name="cycle_semi_annual">نصف سنوي</string>
+    <string name="cycle_yearly">سنوي</string>
+    <string name="cycle_custom_days">أيام مخصصة</string>
+
+    <!-- Urgency Badges -->
+    <string name="badge_overdue">متأخر %1$d يوم</string>
+    <string name="badge_due_today">مستحق اليوم</string>
+    <string name="badge_in_days">خلال %1$d يوم</string>
+    <string name="badge_active">نشط</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">سهل رينيو</string>
+    <string name="summary_active_label">نشط</string>
+    <string name="summary_due_soon_label">خلال 30 يومًا</string>
+    <string name="summary_overdue_label">متأخر</string>
+    <string name="summary_spend_title">إنفاق الاشتراكات</string>
+    <string name="summary_monthly_label">شهريًا</string>
+    <string name="summary_annual_label">سنويًا</string>
+    <string name="search_placeholder">ابحث في الاشتراكات والضمانات والمستندات…</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_due_soon">قريب الاستحقاق</string>
+    <string name="filter_overdue">متأخر</string>
+    <string name="filter_archived">مؤرشف</string>
+    <string name="empty_title">لا توجد عناصر بعد</string>
+    <string name="empty_subtitle">أضف اشتراكًا أو ضمانًا أو مستندًا مهمًا لمتابعة مواعيد التجديد بسهولة.</string>
+    <string name="empty_filtered_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_filtered_subtitle">جرّب تغيير عبارة البحث أو التصفية.</string>
+    <string name="snackbar_deleted">تم حذف \"%1$s\"</string>
+    <string name="snackbar_renewed">تم تجديد \"%1$s\"</string>
+    <string name="snackbar_duplicated">تم إنشاء نسخة من \"%1$s\"</string>
+
+    <!-- Add / Edit Form -->
+    <string name="add_title">عنصر جديد</string>
+    <string name="edit_title">تعديل العنصر</string>
+    <string name="label_item_type">نوع العنصر</string>
+    <string name="label_name_subscription">اسم الخدمة</string>
+    <string name="label_name_warranty">اسم المنتج</string>
+    <string name="label_name_document">اسم المستند</string>
+    <string name="label_category">الفئة</string>
+    <string name="label_amount">المبلغ</string>
+    <string name="label_currency">العملة</string>
+    <string name="label_custom_currency">رمز عملة مخصص</string>
+    <string name="label_billing_cycle">دورة الفوترة</string>
+    <string name="label_custom_days">عدد الأيام</string>
+    <string name="label_next_due_date">تاريخ الاستحقاق القادم</string>
+    <string name="label_purchase_date">تاريخ الشراء</string>
+    <string name="label_warranty_duration_months">مدة الضمان (بالأشهر)</string>
+    <string name="label_issue_date">تاريخ الإصدار</string>
+    <string name="label_expiry_date">تاريخ الانتهاء</string>
+    <string name="label_auto_renew">تجديد تلقائي</string>
+    <string name="label_merchant">المتجر / البائع</string>
+    <string name="label_issuer">جهة الإصدار</string>
+    <string name="label_serial_number">الرقم التسلسلي / رقم الطلب</string>
+    <string name="label_reference_number">الرقم المرجعي / الوثيقة</string>
+    <string name="label_payment_method">طريقة الدفع</string>
+    <string name="label_status">الحالة</string>
+    <string name="label_reminders">مواعيد التذكير</string>
+    <string name="label_notes">ملاحظات</string>
+    <string name="label_attachment">مرفق الإيصال / الإثبات</string>
+    <string name="no_attachment">لا يوجد مرفق</string>
+    <string name="attachment_attached">تم حفظ المرفق محليًا</string>
+    <string name="validation_name_required">يرجى إدخال الاسم</string>
+    <string name="validation_invalid_date">يرجى اختيار تاريخ صحيح</string>
+    <string name="offset_same_day">نفس اليوم</string>
+    <string name="offset_days">قبل %1$d يوم</string>
+    <string name="quick_duration_months">%1$d ش</string>
+    <string name="quick_duration_years">%1$d س</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">تفاصيل العنصر</string>
+    <string name="detail_due_date">تاريخ الاستحقاق / الانتهاء</string>
+    <string name="detail_start_date">تاريخ البدء / الإصدار</string>
+    <string name="detail_history_title">سجل التجديدات</string>
+    <string name="detail_history_empty">لا توجد تجديدات مسجّلة بعد.</string>
+    <string name="detail_history_entry">%1$s ← %2$s</string>
+    <string name="detail_renew_dialog_title">تحديد كمجدّد</string>
+    <string name="detail_renew_dialog_desc">سيتم تسجيل عملية التجديد وتحديث الموعد القادم إلى %1$s.</string>
+    <string name="detail_amount_paid">المبلغ المدفوع</string>
+    <string name="detail_renewal_note">ملاحظة (اختياري)</string>
+    <string name="detail_delete_title">حذف العنصر؟</string>
+    <string name="detail_delete_message">سيتم حذف \"%1$s\" وسجل تجديداته بالكامل.</string>
+    <string name="detail_auto_renew_on">التجديد التلقائي مفعّل</string>
+    <string name="detail_auto_renew_off">تجديد يدوي</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_reminders">التذكيرات والإشعارات</string>
+    <string name="settings_section_backup">النسخ الاحتياطي والتصدير</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_default_currency">العملة الافتراضية</string>
+    <string name="settings_default_reminders">مواعيد التذكير الافتراضية</string>
+    <string name="settings_notif_status">إذن الإشعارات</string>
+    <string name="settings_notif_granted">مفعّل</string>
+    <string name="settings_notif_denied">غير مفعّل</string>
+    <string name="settings_export_json">تصدير نسخة احتياطية JSON</string>
+    <string name="settings_export_json_desc">يشمل جميع العناصر وسجل التجديدات</string>
+    <string name="settings_import_json">استيراد نسخة احتياطية JSON</string>
+    <string name="settings_import_json_desc">التحقق من الملف واستعادة البيانات</string>
+    <string name="settings_export_csv">تصدير ملخص CSV</string>
+    <string name="settings_export_csv_desc">جدول جاهز لتطبيقات الجداول الحسابية</string>
+    <string name="backup_export_success">تم التصدير بنجاح.</string>
+    <string name="backup_import_success">تم استيراد %1$d عنصر و%2$d سجل تجديد.</string>
+    <string name="backup_error">فشلت العملية: %1$s</string>
+    <string name="import_dialog_title">استيراد نسخة احتياطية</string>
+    <string name="import_dialog_message">تم العثور على %1$d عنصر و%2$d سجل تجديد. اختر طريقة الاستيراد.</string>
+    <string name="import_merge">دمج</string>
+    <string name="import_replace">استبدال الكل</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">تذكيرات التجديد</string>
+    <string name="notif_channel_description">تنبيهات للاشتراكات والضمانات والمستندات القادمة والمتأخرة.</string>
+    <string name="notif_title_overdue">متأخر: %1$s</string>
+    <string name="notif_title_due_today">مستحق اليوم: %1$s</string>
+    <string name="notif_title_due_soon">قادم قريبًا: %1$s</string>
+    <string name="notif_body_overdue">متأخر منذ %1$d يوم. كان الموعد %2$s.</string>
+    <string name="notif_body_due_today">موعد التجديد أو الانتهاء اليوم (%1$s).</string>
+    <string name="notif_body_due_soon">مستحق خلال %1$d يوم في %2$s.</string>
+</resources>

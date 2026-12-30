@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SahlRenew</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_add">Add Item</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Restore</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_back">Back</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_mark_renewed">Mark Renewed</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_copy_suffix">(Copy)</string>
+    <string name="action_pick_photo">Photo</string>
+    <string name="action_pick_file">File</string>
+    <string name="action_open_attachment">Open Attachment</string>
+    <string name="action_remove_attachment">Remove</string>
+    <string name="action_allow_notifications">Allow</string>
+
+    <!-- Item Types -->
+    <string name="type_subscription">Subscription</string>
+    <string name="type_warranty">Warranty</string>
+    <string name="type_document">Document</string>
+    <string name="type_subscriptions">Subscriptions</string>
+    <string name="type_warranties">Warranties</string>
+    <string name="type_documents">Documents</string>
+
+    <!-- Statuses -->
+    <string name="status_active">Active</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_archived">Archived</string>
+
+    <!-- Billing Cycles -->
+    <string name="cycle_weekly">Weekly</string>
+    <string name="cycle_monthly">Monthly</string>
+    <string name="cycle_quarterly">Quarterly</string>
+    <string name="cycle_semi_annual">Semi-Annual</string>
+    <string name="cycle_yearly">Yearly</string>
+    <string name="cycle_custom_days">Custom Days</string>
+
+    <!-- Urgency Badges -->
+    <string name="badge_overdue">Overdue by %1$dd</string>
+    <string name="badge_due_today">Due today</string>
+    <string name="badge_in_days">In %1$dd</string>
+    <string name="badge_active">Active</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">SahlRenew</string>
+    <string name="summary_active_label">Active</string>
+    <string name="summary_due_soon_label">Due in 30d</string>
+    <string name="summary_overdue_label">Overdue</string>
+    <string name="summary_spend_title">Subscription Spend</string>
+    <string name="summary_monthly_label">Monthly</string>
+    <string name="summary_annual_label">Annual</string>
+    <string name="search_placeholder">Search subscriptions, warranties, documents…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_due_soon">Due Soon</string>
+    <string name="filter_overdue">Overdue</string>
+    <string name="filter_archived">Archived</string>
+    <string name="empty_title">Nothing tracked yet</string>
+    <string name="empty_subtitle">Add a subscription, warranty, or important document to stay ahead of renewals.</string>
+    <string name="empty_filtered_title">No matching items</string>
+    <string name="empty_filtered_subtitle">Try changing your search query or filter.</string>
+    <string name="snackbar_deleted">Deleted \"%1$s\"</string>
+    <string name="snackbar_renewed">Marked \"%1$s\" as renewed</string>
+    <string name="snackbar_duplicated">Created a copy of \"%1$s\"</string>
+
+    <!-- Add / Edit Form -->
+    <string name="add_title">New Item</string>
+    <string name="edit_title">Edit Item</string>
+    <string name="label_item_type">Item Type</string>
+    <string name="label_name_subscription">Service Name</string>
+    <string name="label_name_warranty">Product Name</string>
+    <string name="label_name_document">Document Name</string>
+    <string name="label_category">Category</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_currency">Currency</string>
+    <string name="label_custom_currency">Custom Currency Code</string>
+    <string name="label_billing_cycle">Billing Cycle</string>
+    <string name="label_custom_days">Cycle Days</string>
+    <string name="label_next_due_date">Next Due Date</string>
+    <string name="label_purchase_date">Purchase Date</string>
+    <string name="label_warranty_duration_months">Warranty Duration (Months)</string>
+    <string name="label_issue_date">Issue Date</string>
+    <string name="label_expiry_date">Expiry Date</string>
+    <string name="label_auto_renew">Auto-renew</string>
+    <string name="label_merchant">Merchant / Store</string>
+    <string name="label_issuer">Issuer</string>
+    <string name="label_serial_number">Serial / Order Number</string>
+    <string name="label_reference_number">Reference / Policy Number</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="label_status">Status</string>
+    <string name="label_reminders">Reminder Lead Times</string>
+    <string name="label_notes">Notes</string>
+    <string name="label_attachment">Receipt / Proof Attachment</string>
+    <string name="no_attachment">No attachment selected</string>
+    <string name="attachment_attached">Attachment saved locally</string>
+    <string name="validation_name_required">Please enter a name</string>
+    <string name="validation_invalid_date">Please select a valid date</string>
+    <string name="offset_same_day">Same day</string>
+    <string name="offset_days">%1$dd before</string>
+    <string name="quick_duration_months">%1$dm</string>
+    <string name="quick_duration_years">%1$dy</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_title">Item Details</string>
+    <string name="detail_due_date">Due / Expiry Date</string>
+    <string name="detail_start_date">Start / Issue Date</string>
+    <string name="detail_history_title">Renewal History</string>
+    <string name="detail_history_empty">No renewals logged yet.</string>
+    <string name="detail_history_entry">%1$s → %2$s</string>
+    <string name="detail_renew_dialog_title">Mark as Renewed</string>
+    <string name="detail_renew_dialog_desc">This logs a history entry and advances the due date to %1$s.</string>
+    <string name="detail_amount_paid">Amount Paid</string>
+    <string name="detail_renewal_note">Note (optional)</string>
+    <string name="detail_delete_title">Delete Item?</string>
+    <string name="detail_delete_message">\"%1$s\" and its renewal history will be removed.</string>
+    <string name="detail_auto_renew_on">Auto-renew enabled</string>
+    <string name="detail_auto_renew_off">Manual renewal</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_reminders">Reminders &amp; Notifications</string>
+    <string name="settings_section_backup">Offline Backup &amp; Export</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_default_currency">Default Currency</string>
+    <string name="settings_default_reminders">Default Reminder Offsets</string>
+    <string name="settings_notif_status">Notification Permission</string>
+    <string name="settings_notif_granted">Enabled</string>
+    <string name="settings_notif_denied">Disabled</string>
+    <string name="settings_export_json">Export JSON Backup</string>
+    <string name="settings_export_json_desc">Includes all items and renewal history</string>
+    <string name="settings_import_json">Import JSON Backup</string>
+    <string name="settings_import_json_desc">Validate and restore from a backup file</string>
+    <string name="settings_export_csv">Export CSV Summary</string>
+    <string name="settings_export_csv_desc">Spreadsheet-ready list of tracked items</string>
+    <string name="backup_export_success">Export completed successfully.</string>
+    <string name="backup_import_success">Imported %1$d items and %2$d history entries.</string>
+    <string name="backup_error">Backup failed: %1$s</string>
+    <string name="import_dialog_title">Import Backup</string>
+    <string name="import_dialog_message">Found %1$d items and %2$d history entries. Choose how to import them.</string>
+    <string name="import_merge">Merge</string>
+    <string name="import_replace">Replace All</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Renewal Reminders</string>
+    <string name="notif_channel_description">Alerts for upcoming and overdue subscriptions, warranties, and documents.</string>
+    <string name="notif_title_overdue">Overdue: %1$s</string>
+    <string name="notif_title_due_today">Due today: %1$s</string>
+    <string name="notif_title_due_soon">Upcoming: %1$s</string>
+    <string name="notif_body_overdue">Overdue by %1$d day(s). Due date was %2$s.</string>
+    <string name="notif_body_due_today">Renewal or expiry is today (%1$s).</string>
+    <string name="notif_body_due_soon">Due in %1$d day(s) on %2$s.</string>
+</resources>
